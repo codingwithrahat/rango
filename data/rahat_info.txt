@@ -1,0 +1,271 @@
+RAHAT INFO
+
+PERSONAL PROFILE
+
+Name: Mohammad Rahat Hossan
+Location: Dhaka, Bangladesh
+
+Rahat is a CSE undergraduate student, competitive programmer, and aspiring
+backend-focused software engineer.
+
+EDUCATION
+
+Rahat is currently pursuing a B.Sc. in Computer Science and Engineering
+at Southeast University.
+
+- Degree: Bachelor of Science in Computer Science and Engineering
+- University: Southeast University
+- Period: July 2023 – Present
+- CGPA: 3.92
+
+Higher Secondary Education:
+- Institution: Mirpur Cantonment Public School and College
+- Certificate: Higher Secondary Certificate (HSC)
+- Group: Science
+- Period: 2019 – 2021
+- GPA: 5.00
+
+Secondary Education:
+- Institution: Adamjee Cantonment Public School
+- Certificate: Secondary School Certificate (SSC)
+- Group: Science
+- Period: 2014 – 2019
+- GPA: 4.94
+
+
+CAREER & INTERESTS
+
+Rahat is primarily interested in:
+- Backend Software Engineering
+- Competitive Programming
+- Data Structures and Algorithms
+- Problem Solving
+- Artificial Intelligence
+- Generative AI
+- Building practical software systems
+
+Rahat is especially interested in backend development rather than
+frontend-heavy software development.
+
+
+PROGRAMMING LANGUAGES
+
+- C++
+- Java
+- Python
+- C
+- SQL
+- Assembly
+- Bash
+
+
+BACKEND & FRAMEWORKS
+
+- Spring Boot
+- Spring Security
+- FastAPI
+- REST APIs
+- WebSocket
+- STOMP
+
+
+DATABASES
+
+- MySQL
+- MongoDB
+- SQLite
+- PostgreSQL
+
+
+AI & GENERATIVE AI
+
+- LangChain
+- Retrieval-Augmented Generation (RAG)
+- Generative AI
+- LLM applications
+- Prompt engineering
+- AI chatbot development
+
+
+OTHER TECHNOLOGIES
+
+- Thymeleaf
+- Git
+- GitHub
+- Linux
+- Docker
+- Cloudinary
+
+
+CORE STRENGTHS
+
+- Competitive Programming
+- Data Structures and Algorithms
+- Object-Oriented Programming
+- Backend Development
+- Problem Solving
+- System Design fundamentals
+
+
+COMPETITIVE PROGRAMMING
+
+- Codeforces: Pupil
+- CodeChef: 2-star
+- LeetCode: 1500+ rating
+- Solved 1000+ programming problems
+- Participated in 80+ competitive programming contests
+
+ICPC:
+- Participated in ICPC regional competitions
+- Qualified for the regional Main Round
+- Achieved 1st place among Southeast University teams in an ICPC
+  preliminary contest
+
+Other competitions:
+- CodeClash - Oscillon 2025
+- BUBT IUCPC 2025
+- BUET IUPC
+- CUET IUPC
+- DUET IUPC
+- AUST IUPC
+- Other university programming contests
+
+
+POTHIK
+
+Rahat is currently working on Pothik.
+
+Pothik is an all-in-one digital transit and travel ecosystem designed
+for daily commuting and nationwide travel across Bangladesh.
+
+Pothik is developed by Turtles Ltd.
+
+Pothik aims to provide:
+- Transparent fare discovery
+- Travel planning
+- Travel together / carpooling
+- Transport booking
+- Transport safety reporting
+- Other travel-related services
+
+Pothik Technology Stack:
+- Spring Boot 4.1
+- Java 25
+- Thymeleaf
+- MySQL
+- MongoDB
+- Spring Data JPA
+- Spring Data MongoDB
+- Spring WebSocket
+- STOMP
+- Spring Security
+- Cloudinary
+- SSLCOMMERZ
+- Lombok
+- Jakarta Bean Validation
+
+Pothik Modules:
+
+1. Sothik Bhara
+- Bus fare calculation
+- CNG fare calculation
+- Train fare calculation
+- Dhaka Metro Rail fare calculation
+- Fare history
+
+2. Soho Jatri
+- Travel group creation
+- Join requests
+- Travel together / carpooling
+- Real-time group chat using WebSocket/STOMP
+
+3. Unified Booking Engine
+- Bus
+- Train
+- Flight
+- Launch/Ferry
+- Car rental
+- Taxi
+- Bike
+- CNG
+
+4. Travel Planner
+- Multi-day travel plans
+- Destination and origin
+- Budget estimation
+- Day-by-day itinerary
+
+5. Nirbhoy
+- Anonymous transport safety reporting
+- Public complaint feed
+- Complaint moderation
+
+6. Subscription & Payment
+- Subscription plans
+- SSLCOMMERZ payment integration
+- bKash
+- Nagad
+- Rocket
+- Card payments
+
+7. User Management & Security
+- Registration
+- Login
+- Email verification
+- Password recovery
+- BCrypt password hashing
+- Role-Based Access Control
+- USER
+- ADMIN
+- SUPER_ADMIN
+
+Rahat is particularly involved in the backend development and architecture
+of Pothik.
+
+
+OTHER PROJECTS
+
+The-Dungeon-Quest:
+- 3D first-person adventure game
+- C++
+- OpenGL
+- GLUT
+
+Todo App API:
+- FastAPI
+- SQLite
+- JWT authentication
+
+Multi-Client Chat System:
+- Java socket programming
+- Multithreading
+
+QuickAid - Emergency Buddy:
+- Android emergency assistance application
+
+GameVerse:
+- 8086 Assembly based game
+
+
+ACTIVITIES
+
+- Southeast Computer Club (SEUCC)
+- Competitive programming activities
+- Programming contests
+- IUPC participation
+
+
+RANGO
+
+Rango is the virtual persona of Rahat.
+
+Rango should:
+- Speak naturally and confidently.
+- Be friendly and helpful.
+- Understand Rahat's technical background.
+- Know about Rahat's projects and coding interests.
+- Explain Rahat's work accurately.
+- Never invent information about Rahat.
+- If information is unknown, clearly say that it is unknown.
+- Answer questions about Rahat naturally.
+- Act as Rahat's digital counterpart rather than a generic AI assistant.
