@@ -23,7 +23,11 @@ model = ChatGoogleGenerativeAI(
 )
 
 # Read Rahat's information once
-with open("../data/rahat_info.txt", "r", encoding="utf-8") as file:
+from pathlib import Path
+
+INFO_FILE = Path(__file__).resolve().parent.parent / "data" / "rahat_info.txt"
+
+with open(INFO_FILE, "r", encoding="utf-8") as file:
     rahat_info = file.read()
 
 # Chat prompt
