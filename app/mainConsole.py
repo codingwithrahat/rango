@@ -3,6 +3,7 @@ from dotenv import load_dotenv
 
 from langchain_core.prompts import ChatPromptTemplate, MessagesPlaceholder
 from langchain_core.messages import HumanMessage, AIMessage, SystemMessage
+from langchain_community.document_loaders import TextLoader
 
 load_dotenv()
 
@@ -16,13 +17,21 @@ chat_template = ChatPromptTemplate([
     MessagesPlaceholder(variable_name="chat_history")
 ])
 
+chat_history = []
 rahat_info = []
 
-chat_history = []
+# with open("../data/rahat_info.txt", "r") as file:
+#     rahat_info.extend(file.readlines())
 
-with open("../data/rahat_info.txt", "r") as file:
-    rahat_info.extend(file.readlines())
+loader = TextLoader("../data/rahat_info.txt")
+documents = loader.load()
 
+rahat_info.append(documents[0].page_content) #message plaeholder expects a list of string or massages.
+# MessagesPlaceholder accepts a list of messages or strings.
+# Strings are converted into HumanMessage by default.
+
+# rahat_info.append(SystemMessage(content=documents[0].page_content))
+# # We can explicitly pass SystemMessage instead of using the default HumanMessage.
 
 while True:
     user_input = input("You: ")
