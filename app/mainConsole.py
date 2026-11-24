@@ -1,9 +1,9 @@
 from langchain_google_genai import ChatGoogleGenerativeAI
 from dotenv import load_dotenv
-
 from langchain_core.prompts import ChatPromptTemplate, MessagesPlaceholder
 from langchain_core.messages import HumanMessage, AIMessage, SystemMessage
 from langchain_community.document_loaders import TextLoader
+from langchain_core.output_parsers import StrOutputParser
 
 load_dotenv()
 
@@ -11,7 +11,7 @@ model = ChatGoogleGenerativeAI(
     model="gemini-3.5-flash-lite"
 )
 
-chat_template = ChatPromptTemplate([
+prompt = ChatPromptTemplate([
     ('system', "You are Rango, the virtual persona of rahat"),
     MessagesPlaceholder(variable_name="rahat_info"),
     MessagesPlaceholder(variable_name="chat_history")
@@ -25,6 +25,8 @@ rahat_info = []
 
 loader = TextLoader("../data/rahat_info.txt")
 documents = loader.load()
+
+parser = StrOutputParser()
 
 rahat_info.append(documents[0].page_content) #message plaeholder expects a list of string or massages.
 # MessagesPlaceholder accepts a list of messages or strings.
@@ -41,13 +43,13 @@ while True:
 
     chat_history.append(HumanMessage(content=user_input))
 
-    prompt = chat_template.invoke({'rahat_info': rahat_info, 'chat_history': chat_history})
+    chain = prompt | model | parser
 
-    ans = model.invoke(prompt)
+    ans = chain.invoke({'rahat_info': rahat_info, 'chat_history': chat_history})
 
-    chat_history.append(AIMessage(content=ans.content))
+    chat_history.append(AIMessage(content=ans))
 
-    print(f"Rango: {ans.content[0]['text']}")
+    print("Rango : ", ans)
 
 
 
