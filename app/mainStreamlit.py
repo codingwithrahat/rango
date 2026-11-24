@@ -21,12 +21,12 @@ prompt = ChatPromptTemplate([
 chat_history = []
 rahat_info = []
 
-BASE_DIR = Path(__file__).resolve().parent
+BASE_DIR = Path(__file__).resolve().parent.parent
 
-file_path = BASE_DIR / "rahat_info.txt"
+file_path = BASE_DIR / "data" / "rahat_info.txt"
 
-# Load personal information using TextLoader
 loader = TextLoader(str(file_path))
+
 documents = loader.load()
 
 # Convert personal information into SystemMessage
