@@ -22,7 +22,7 @@ chat_history = []
 rahat_info = []
 
 # Load personal information using TextLoader
-loader = TextLoader("../data/rahat_info.txt")
+loader = TextLoader("rahat_info.txt")
 documents = loader.load()
 
 # Convert personal information into SystemMessage

@@ -23,7 +23,7 @@ rahat_info = []
 # with open("../data/rahat_info.txt", "r") as file:
 #     rahat_info.extend(file.readlines())
 
-loader = TextLoader("../data/rahat_info.txt")
+loader = TextLoader("rahat_info.txt")
 documents = loader.load()
 
 parser = StrOutputParser()
