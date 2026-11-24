@@ -2,6 +2,9 @@
 langchain
 langchain-core
 
+#langchain community
+langchain-community
+
 # OpenAI Integration
 langchain-openai
 openai
