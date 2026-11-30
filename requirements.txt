@@ -28,8 +28,10 @@ python-dotenv
 numpy
 scikit-learn
 
-# UI
+# UI / API
 streamlit
+fastapi
+uvicorn
 
 # Machine Learning Framework
 torch
