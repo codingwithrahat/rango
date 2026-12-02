@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rango — Here for your support</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="top-bar">
+      <div class="brand">
+        <img src="/logo/logo.png" alt="Rango Logo" class="brand-logo" />
+        <span class="brand-name">Rango</span>
+      </div>
+      <button id="reset-btn" type="button">New Chat</button>
+    </header>
+
+    <main id="chat-box" class="chat-box">
+      <section id="welcome-hero" class="welcome-hero">
+        <div class="hero-avatar-wrap">
+          <img src="/logo/logo.png" alt="Rango Mascot" class="hero-logo" />
+        </div>
+        <p id="greeting-text" class="greeting-text">Good Afternoon</p>
+        <h1 class="hero-title">I am Rango! Here for your support.</h1>
+        <p class="hero-subtitle">Ask me anything about Rahat's background, skills, projects, or CV.</p>
+      </section>
+    </main>
+
+    <form id="chat-form" class="chat-form">
+      <input
+        id="user-input"
+        type="text"
+        placeholder="Ask Rango anything..."
+        autocomplete="off"
+        required
+      />
+      <button id="send-btn" type="submit">Send</button>
+    </form>
+  </div>
+
+  <script src="/static/script.js"></script>
+</body>
+</html>

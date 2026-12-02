@@ -4,6 +4,7 @@ langchain-core
 
 #langchain community
 langchain-community
+pypdf
 
 # OpenAI Integration
 langchain-openai
