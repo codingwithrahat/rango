@@ -1,38 +1,17 @@
-# LangChain Core
+# Web Framework & Server
+fastapi
+uvicorn
+pydantic
+
+# LangChain & Document Loaders
 langchain
 langchain-core
-
-#langchain community
 langchain-community
 pypdf
 
-# OpenAI Integration
-langchain-openai
-openai
-
-# Anthropic Integration
-langchain-anthropic
-
-# Google Gemini (PaLM) Integration
+# Google Gemini Integration
 langchain-google-genai
 google-generativeai
 
-# Hugging Face Integration
-langchain-huggingface
-transformers
-huggingface-hub
-
 # Environment Variable Management
 python-dotenv
-
-# Machine Learning Utilities
-numpy
-scikit-learn
-
-# UI / API
-streamlit
-fastapi
-uvicorn
-
-# Machine Learning Framework
-torch
